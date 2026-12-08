@@ -71,9 +71,9 @@ input {
     // focus-follows-mouse max-scroll-amount="0%"
 }
 
-// Dell U2715H at the second desk (2560 wide): ends at x=3072 so it touches the laptop's left edge
+// Dell U2715H at the second desk: sits above the laptop, centred (2560x1440, so y=-1440)
 output "Dell Inc. DELL U2715H 6VY7R66304RS" {
-    position x=512 y=0
+    position x=2544 y=-1440
 }
 
 // "left" — Samsung U32R59x
