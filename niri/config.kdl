@@ -76,6 +76,16 @@ output "Dell Inc. DELL U2715H 6VY7R66304RS" {
     position x=2544 y=-1440
 }
 
+// "left" (portable) — MSI MP161 E2, 15.6" 1080p.
+// Matched by make/model/serial because it also appears on DP-3; it must stay
+// above the DP-3 block below so this rule wins. Right edge (1152+1920) meets
+// eDP-1 at x=3072.
+output "Microstep MSI MP161 E2 PB7H296502055" {
+    mode "1920x1080@60.000"
+    scale 1
+    position x=1152 y=0
+}
+
 // "left" — Samsung U32R59x
 output "DP-3" {
     position x=0 y=0
